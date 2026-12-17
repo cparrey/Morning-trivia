@@ -1,4 +1,4 @@
-# Morning Trivia — v1.0.0 · Build 3
+# Morning Trivia — v1.0.0 · Build 4
 
 A personal trivia host for Chris’s morning meetings at Burwood.
 
@@ -6,7 +6,7 @@ A personal trivia host for Chris’s morning meetings at Burwood.
 - Three choices per question: one correct answer and two alternatives.
 - Choose one or several categories, or mix everything.
 - Rounds of 5, 10 or 15 questions, or keep going.
-- Reveal the answer, then explicitly mark the question as asked.
+- Answers show automatically by default. Switch this off in Settings for manual reveal.
 - Asked questions are excluded from all future new rounds.
 - Pause/resume, skip, undo, search history, hide/flag questions.
 - Backup export/import; imports merge existing history.
@@ -30,7 +30,7 @@ The website contains no private workplace material. Your question history stays 
 
 ## Use it in a meeting
 
-Choose **Mix it up**, or tap a category (and optionally add others). Choose the round length and tap **Start**. Read the question and A/B/C choices. Tap **Reveal answer**. Once you have asked it, tap **Mark as asked & next**. Revealing on its own never uses a question.
+Choose **Mix it up**, or tap a category (and optionally add others). Choose the round length and tap **Start**. Read the question and A/B/C choices. The correct choice is highlighted unless you turn off **Show answers automatically** in Settings. Once you have asked it, tap **Mark as asked & next**. Revealing on its own never uses a question.
 
 **Skip** moves past a question for this round only. **Pause round** returns home with the round saved. **History** lets you undo a mark. **Hide / flag** keeps a question out of future rounds until you restore it; notes are local and are not sent to anyone.
 
@@ -46,7 +46,7 @@ Offline use requires one successful load over HTTPS and a service-worker-capable
 
 ## Source and content notes
 
-See `CONTENT-NOTES.md` for the review scope and limitations. Every question includes a reference URL, exposed after answer reveal. These links are references, not endorsements. Wording is original; no brand logos or copyrighted images are embedded.
+See `CONTENT-NOTES.md` for the review scope and limitations. Every question includes a reference URL, shown with the answer. These links are references, not endorsements. Wording is original; no brand logos or copyrighted images are embedded.
 
 ## Files and maintenance
 
